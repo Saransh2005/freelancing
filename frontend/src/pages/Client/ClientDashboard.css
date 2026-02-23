@@ -1,0 +1,105 @@
+.client-dashboard {
+    padding: 6rem 2rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    color: white;
+}
+
+.welcome-banner {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.welcome-banner h1 {
+    font-size: 3rem;
+    background: linear-gradient(to right, #fff, var(--primary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-banner p {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+}
+
+.search-section {
+    margin-bottom: 4rem;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    max-width: 700px;
+    background: var(--card-bg);
+    padding: 0.5rem;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+}
+
+.search-bar input {
+    flex-grow: 1;
+    background: transparent;
+    border: none;
+    padding: 1rem;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0 2rem;
+    border-radius: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.search-btn:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4);
+}
+
+.section-title {
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    border-left: 4px solid var(--primary);
+    padding-left: 1.5rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 3rem;
+}
+
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.error-text {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.empty-feed {
+    text-align: center;
+    padding: 5rem;
+    background: var(--card-bg);
+    border-radius: 30px;
+    border: 2px dashed var(--glass-border);
+}

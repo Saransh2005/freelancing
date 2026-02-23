@@ -1,0 +1,81 @@
+.upload-page {
+    padding: 6rem 2rem 2rem;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload-card {
+    width: 100%;
+    max-width: 640px;
+    padding: 3.5rem;
+    border-radius: var(--radius-xl);
+}
+
+.upload-card h2 {
+    margin-bottom: 2rem;
+    background: linear-gradient(to right, #fff, var(--primary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem;
+}
+
+.upload-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.upload-card label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: -0.75rem;
+}
+
+.upload-card input,
+.upload-card textarea {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    padding: 0.875rem 1rem;
+    border-radius: 12px;
+    color: white;
+    font-family: inherit;
+}
+
+.upload-card textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.upload-card button[type="submit"] {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.upload-card button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}

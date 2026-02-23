@@ -1,0 +1,186 @@
+.product-card {
+    padding: 2rem;
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    border-color: rgba(99, 102, 241, 0.4);
+    transform: translateY(-8px);
+    box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.4), 0 18px 36px -18px rgba(0, 0, 0, 0.4);
+}
+
+.product-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.product-card-header h3 {
+    font-size: 1.4rem;
+    color: #fff;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.product-price {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 1.3rem;
+    background: rgba(99, 102, 241, 0.1);
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+}
+
+.product-description {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.product-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--glass-border);
+    padding-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.interest-count {
+    font-size: 0.85rem;
+    color: #a5b4fc;
+    font-weight: 500;
+}
+
+.interest-btn {
+    background: var(--glass-border);
+    border: 1px solid var(--glass-border);
+    color: white;
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.interest-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    animation: pulse-glow 2s infinite;
+}
+
+.chat-btn-link {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    padding: 0.5rem 0.8rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: var(--transition);
+}
+
+.chat-btn-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Comments Section */
+.comment-toggle {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--primary);
+    cursor: pointer;
+    font-weight: 600;
+    padding: 0.5rem;
+    border-radius: 8px;
+    background: rgba(99, 102, 241, 0.05);
+    transition: var(--transition);
+}
+
+.comment-toggle:hover {
+    background: rgba(99, 102, 241, 0.1);
+}
+
+.comments-section {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.comments-list {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-bottom: 1rem;
+}
+
+.comment-item {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.8rem;
+    border-radius: 12px;
+    margin-bottom: 0.5rem;
+}
+
+.comment-item strong {
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 0.2rem;
+    color: #fff;
+}
+
+.comment-item p {
+    font-size: 0.9rem;
+    margin: 0;
+    color: var(--text-muted);
+}
+
+.comment-date {
+    font-size: 0.7rem;
+    opacity: 0.5;
+    margin-top: 0.3rem;
+    display: block;
+}
+
+.comment-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.comment-form input {
+    flex-grow: 1;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    color: white;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.comment-form button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.no-comments {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}

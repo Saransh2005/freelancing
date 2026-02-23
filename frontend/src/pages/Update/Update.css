@@ -1,0 +1,130 @@
+.update-page {
+    padding: 6rem 2rem 2rem;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.update-card {
+    width: 100%;
+    max-width: 640px;
+    padding: 3.5rem;
+    border-radius: var(--radius-xl);
+}
+
+.update-card h1 {
+    margin-bottom: 2rem;
+    background: linear-gradient(to right, #fff, var(--primary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem;
+}
+
+.update-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.update-card label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: -0.75rem;
+}
+
+.update-card input,
+.update-card textarea,
+.update-card select {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    padding: 0.875rem 1rem;
+    border-radius: 12px;
+    color: white;
+    font-family: inherit;
+    width: 100%;
+    outline: none;
+    transition: var(--transition);
+}
+
+.update-card input:focus,
+.update-card textarea:focus,
+.update-card select:focus {
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.update-card textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.update-card select {
+    height: 100px;
+}
+
+.update-card button[type="submit"] {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 8px 20px -8px var(--primary-glow);
+}
+
+.update-card button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px -10px var(--primary-glow);
+    filter: brightness(1.1);
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.img-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border: 1px solid var(--glass-border);
+}
+
+.img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.img-card button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(239, 68, 68, 0.8);
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-button button {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px dashed var(--glass-border);
+    color: var(--text-muted);
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
